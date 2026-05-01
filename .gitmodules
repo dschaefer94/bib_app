@@ -1,0 +1,9 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/dschaefer94/bib_app_backend.git
+[submodule "frontends/ios"]
+	path = frontends/ios
+	url = https://github.com/dschaefer94/bib_app_frontend-ios.git
+[submodule "infra"]
+	path = infra
+	url = https://github.com/dschaefer94/bib_app_infra.git
