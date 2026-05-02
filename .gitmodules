@@ -7,3 +7,12 @@
 [submodule "infra"]
 	path = infra
 	url = https://github.com/dschaefer94/bib_app_infra.git
+[submodule "api-contracts"]
+	path = api-contracts
+	url = https://github.com/dschaefer94/bib_app_api-contracts.git
+[submodule "backends/timetable"]
+	path = backends/timetable
+	url = https://github.com/dschaefer94/bib_app_backend-timetable.git
+[submodule "backends/user"]
+	path = backends/user
+	url = https://github.com/dschaefer94/bib_app_backend-user.git
